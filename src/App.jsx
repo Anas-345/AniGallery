@@ -1,0 +1,13 @@
+import "./App.css";
+import anime from "./data.js";
+import Card from "./components/Card.jsx";
+
+function App() {
+  return (
+    <div className="bg-stone-900 flex mx-6 my-16">
+    {anime.map(data => <Card image={data.image} key={data.name} name={data.name} episodes={data.episodes} ratings={data.rating} releasedate={data.releaseYear} description={data.description} genre={data.genre}/>)}
+    </div>
+  );
+}
+
+export default App;
